@@ -1,4 +1,3 @@
-
 # Setup and Testing Guide
 
 ## 1. Introduction
